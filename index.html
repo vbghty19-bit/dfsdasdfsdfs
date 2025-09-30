@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Студия красоты "Элегантность" | Ваша красота - наша работа</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Элегантность</h1>
+            </div>
+            <nav class="nav">
+                <a href="#services" class="nav-item">Услуги</a>
+                <a href="#masters" class="nav-item">Мастера</a>
+                <a href="#gallery" class="nav-item">Галерея</a>
+                <a href="#contact" class="nav-item">Контакты</a>
+            </nav>
+            <button class="btn-primary" onclick="openModal()">Запись онлайн</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Ваша красота - наша работа</h2>
+            <p>Профессиональные услуги по уходу за собой в самом сердце города</p>
+            <button class="btn-large" onclick="openModal()">Записаться сейчас</button>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Наши услуги</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Стрижки и укладки</h3>
+                    <p>Модные стрижки, креативное окрашивание, вечерние прически</p>
+                </div>
+                <div class="service-card">
+                    <h3>Маникюр и педикюр</h3>
+                    <p>Аппаратный маникюр, гель-лак, дизайн ногтей любой сложности</p>
+                </div>
+                <div class="service-card">
+                    <h3>Макияж</h3>
+                    <p>Дневной, вечерний, свадебный макияж от профессиональных визажистов</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="masters" class="masters">
+        <div class="container">
+            <h2>Наши мастера</h2>
+            <div class="masters-grid">
+                <div class="master-card">
+                    <img src="image/Mizulina_Ekaterina.jpg" class="master-photo">
+                    <h3>Анна Иванова</h3>
+                    <p>Топ-стилист с 10-летним опытом</p>
+                </div>
+                <div class="master-card">
+                    <img src="image/Megan_Fox_2.jpg" class="master-photo">
+                    <h3>Мария Петрова</h3>
+                    <p>Эксперт по ногтевому сервису</p>
+                </div>
+                <div class="master-card">
+                    <img src="image/medium-19md.jpg" class="master-photo">
+                    <h3>Елена Сидорова</h3>
+                    <p>Профессиональный визажист</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Наши работы</h2>
+            <div class="gallery-grid">
+                <img src="image/photo1.jpg" class="gallery-item">
+                <img src="image/photo 3.jpg" class="gallery-item">
+                <img src="image/photo 2.jpeg" class="gallery-item">
+                <img src="image/photo 4.jpg" class="gallery-item">
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Контакты</h2>
+            <div class="contact-info">
+                <p>📍 г. Минск, ул. Красивая, 123</p>
+                <p>📞 +375 (29) 123-45-67</p>
+                <p>🕒 Ежедневно с 9:00 до 21:00</p>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Студия красоты "Элегантность". Все права защищены.</p>
+        </div>
+    </footer>
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+<h2>Онлайн-запись</h2>
+            <form>
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="tel" placeholder="Телефон" required>
+                <select>
+                    <option>Выберите услугу</option>
+                    <option>Стрижка</option>
+                    <option>Маникюр</option>
+                    <option>Макияж</option>
+                </select>
+                <input type="date" required>
+                <button type="submit">Записаться</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        function openModal() {
+            document.getElementById('modal').style.display = 'block';
+        }
+        
+        function closeModal() {
+            document.getElementById('modal').style.display = 'none';
+        }
+        
+        window.onclick = function(event) {
+            const modal = document.getElementById('modal');
+            if (event.target == modal) {
+                closeModal();
+            }
+        }
+    </script>
+</body>
+</html>
